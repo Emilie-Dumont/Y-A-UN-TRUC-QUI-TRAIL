@@ -69,3 +69,11 @@ Route::get('/products/{id}/{slug}', function (int $id, string $slug) {
     return view('products.show', compact('product', 'otherProducts'));
 })->name('products.show');
 
+// Pages statiques : pas de données, juste une vue
+Route::get('/qui-je-suis', function () {
+    return view('pages.about');
+})->name('about');
+
+Route::get('/contacts', function () {
+    return view('pages.contacts');
+})->name('contacts');

@@ -56,4 +56,13 @@
         line-height: 1.85;
         color: #4A5A45;
     }
+
+    .contact-item {
+        transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-item:hover {
+        transform: translateX(5px);
+        border-color: #8FAF6A;
+    }
 </style>
