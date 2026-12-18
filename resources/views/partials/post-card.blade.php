@@ -10,7 +10,7 @@
           {{-- On utilise la fonction Str::limit pour tronquer le contenu du post à 120 caractères, et strip_tags pour enlever les balises HTML --}}
           {{ Str::limit(strip_tags($post->content), 120) }}
       </p>
-      <a href="post.html"
+      <a href="{{ route('posts.show', [$post->id, Str::slug($post->title)]) }}"
           class="inline-flex items-center gap-1.5 tag text-xs font-semibold uppercase text-forest hover:gap-3 transition-all duration-200">
           Lire
           <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
