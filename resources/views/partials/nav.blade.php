@@ -13,7 +13,7 @@
                      </a>
                  </li>
                  <li>
-                     <a href="products.html"
+                     <a href="{{ route('products.index') }}"
                          class="tag text-xs font-semibold uppercase px-3 py-1.5 text-fog hover:text-moss transition-colors duration-200">
                          Produits
                      </a>

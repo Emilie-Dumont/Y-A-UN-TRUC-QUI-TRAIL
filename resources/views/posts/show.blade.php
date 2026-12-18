@@ -19,7 +19,7 @@
         <div class="absolute bottom-5 left-5 z-10">
             <nav aria-label="Fil d'Ariane">
                 <ol class="flex items-center gap-2 text-xs">
-                    <li><a "href="{{ route('posts.index') }}"
+                    <li><a href="{{ route('posts.index') }}"
                             class="tag font-semibold uppercase text-moss hover:text-linen transition-colors">Blog</a></li>
                     <li class="text-fog/40">/</li>
                     <li class="tag font-semibold uppercase text-fog/70 truncate">{{ $post->title }}</li>
